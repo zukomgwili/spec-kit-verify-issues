@@ -1,0 +1,27 @@
+# Verify Issues Extension Configuration
+# Copy this file to .specify/extensions/verify-issues/verify-issues-config.yml
+# and adjust values for your project.
+
+verify_issues:
+  # Issue source: "github" (uses `gh` CLI) or "bd" (reads .beads/issues.jsonl)
+  issue_source: github
+
+  # Branch to diff against. Usually "main" or "master".
+  base_branch: main
+
+  # Optional filter for GitHub Issues.
+  # Uncomment and set ONE of the following:
+  #
+  # Filter by label — only issues with this label are checked:
+  # issue_filter:
+  #   label: speckit
+  #
+  # Filter by milestone title:
+  # issue_filter:
+  #   milestone: "Sprint 1"
+  #
+  # Filter by comma-separated issue numbers:
+  # issue_filter:
+  #   numbers: "12,13,14,15"
+
+  # issue_filter: {}  # empty = check all open issues
